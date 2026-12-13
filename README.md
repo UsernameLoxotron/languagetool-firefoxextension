@@ -1,8 +1,8 @@
 
 This guide explains how to fix the bug affecting the latest versions of Language Tool, as shown in the image below.\
 \
-<img width="390" height="405" alt="image" src="https://github.com/user-attachments/assets/946e0d66-4e8f-43ba-9aad-86ad7d3f149f" />
-
+<img width="390" height="405" alt="image" src="https://github.com/user-attachments/assets/946e0d66-4e8f-43ba-9aad-86ad7d3f149f" />\
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;&emsp;&emsp;↑↑↑
 ## Installation Guide
 
 ### Option 1: Install from Releases
